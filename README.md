@@ -35,6 +35,26 @@ Everything after step 1 happens in under a couple of seconds — there's no clou
 
 ---
 
+## 📱 App screenshots
+
+| Home | Analytics — Students |
+|---|---|
+| ![Home dashboard](assets/screenshots/home-dashboard.png) | ![Analytics students](assets/screenshots/analytics-students.png) |
+
+| Analytics — AI Insights | Ask AXIOM (AI assistant) |
+|---|---|
+| ![AI insights](assets/screenshots/analytics-ai-insights.png) | ![Ask AXIOM](assets/screenshots/ask-axiom-assistant.png) |
+
+The companion Android app lets a teacher/parent upload books, auto-generate per-paragraph audio, track each student's reading progress, and ask a built-in AI assistant questions about the class ("Which students need extra help?").
+
+---
+
+## 📷 Product photos
+
+_Coming soon — physical photos of the sealed pen, PAM8403/speaker wiring, and the NanoPi board will be added here._
+
+---
+
 ## 🔧 Hardware
 
 | Component | Role |
