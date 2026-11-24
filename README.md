@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b6cb0,100:1a365d&height=220&section=header&text=AXIOM%20Smart%20Pen&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Point.%20Scan.%20Listen.&descAlignY=58&descSize=20" width="100%"/>
 
 <a href="https://github.com/SRECONICS/axiom-smart-pen">
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=2B6CB0&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=70&lines=A+QR-code+pen+that+reads+books+out+loud;No+app+pairing.+No+bluetooth.+Just+point+and+listen.;Built+on+a+%2415+single-board+computer." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=2B6CB0&center=true&vCenter=true&multiline=true&repeat=true&width=820&height=90&lines=A+QR-code+pen+that+reads+books+out+loud;No+app+pairing.+No+bluetooth.+Just+point+and+listen.;Built+on+a+%2415+single-board+computer." alt="Typing SVG" />
 </a>
 
 <br/>
