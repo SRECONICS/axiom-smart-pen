@@ -1,0 +1,15 @@
+[Unit]
+Description=AXIOM Smart Pen QR Scan Loop (device 2)
+
+[Service]
+Type=simple
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/usr/bin/python3 -u /home/pi/axiom_pen_qr.py
+Restart=always
+RestartSec=3
+User=pi
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

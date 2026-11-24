@@ -1,0 +1,15 @@
+[Unit]
+Description=AXIOM Smart Pen - Fast QR Scanner
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi
+ExecStart=/bin/bash -c '/usr/bin/python3 /home/pi/axiom_pen_fastqr.py >> /home/pi/axiom_run.log 2>&1'
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

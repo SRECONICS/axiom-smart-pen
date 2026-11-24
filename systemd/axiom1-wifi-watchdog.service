@@ -1,0 +1,14 @@
+[Unit]
+Description=AXIOM WiFi Watchdog - auto-recovers brcmfmac driver crashes
+After=network-online.target axiom-pen-qr.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=pi
+ExecStart=/bin/bash /home/pi/wifi_watchdog.sh
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

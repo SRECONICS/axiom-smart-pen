@@ -1,0 +1,12 @@
+[Unit]
+Description=AXIOM WiFi Watchdog (device 2) - auto-recovers brcmfmac driver crashes
+
+[Service]
+Type=simple
+ExecStart=/bin/bash /home/pi/wifi_watchdog.sh
+Restart=always
+RestartSec=5
+User=pi
+
+[Install]
+WantedBy=multi-user.target
